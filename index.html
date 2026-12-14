@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Primary SEO Metadata -->
+  <title>Jeyapritha. S — Full Stack Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Jeyapritha. S, a B.Tech IT student at Alagappa Chettiar Government College of Engineering and Technology, Karaikudi, seeking Full Stack Developer internships and software roles.">
+  <meta name="keywords" content="Jeyapritha S, Full Stack Developer, B.Tech IT, Software Developer Portfolio, Karaikudi, HTML, CSS, JavaScript, Python, Java, C, MySQL, Git, GitHub">
+  <meta name="author" content="Jeyapritha. S">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b1f3a">
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jeyapritha. S — Full Stack Developer Portfolio">
+  <meta property="og:description" content="Projects, technical skills, education, and contact details for Jeyapritha. S, an aspiring Full Stack Developer.">
+  <meta property="og:url" content="https://github.com/paruthi223">
+  <meta property="og:image" content="assets/images/profile-placeholder.svg">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jeyapritha. S — Full Stack Developer Portfolio">
+  <meta name="twitter:description" content="Portfolio of Jeyapritha. S, targeting Full Stack Developer internships and entry-level roles.">
+  <meta name="twitter:image" content="assets/images/profile-placeholder.svg">
+
+  <!-- Favicon & Stylesheet -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Initial Page Loading Animation -->
+  <div id="pageLoader" class="page-loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <div class="loader-content">
+      <div class="loader-spinner" aria-hidden="true"></div>
+      <p class="loader-text">Loading portfolio</p>
+    </div>
+  </div>
+
+  <!-- Keyboard Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- A. Navbar -->
+  <header id="header" class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#hero" class="nav-brand" aria-label="Jeyapritha. S Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name">Jeyapritha. S</span>
+      </a>
+
+      <button
+        type="button"
+        id="navToggle"
+        class="nav-toggle"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+
+      <ul id="navMenu" class="nav-menu">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- B. Hero Section -->
+    <section id="hero" class="hero section" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-accent-line hero-accent-line--top"></div>
+        <div class="hero-orb hero-orb--primary"></div>
+        <div class="hero-orb hero-orb--secondary"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-status animate-hero">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for Full Stack Developer internships and entry-level roles
+          </p>
+
+          <h1 id="hero-title" class="hero-title animate-hero">Jeyapritha. S</h1>
+
+          <p class="hero-subtitle animate-hero">Full Stack Developer</p>
+
+          <p class="hero-typing animate-hero">
+            Building
+            <span id="typingText" class="typing-text" aria-live="polite">end-to-end web applications</span><span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-description animate-hero">
+            B.Tech Information Technology student at Alagappa Chettiar Government College of Engineering and Technology, Karaikudi. I build accessible interfaces and structured database-backed web applications.
+          </p>
+
+          <div class="hero-actions animate-hero">
+            <a
+              href="resume/resume.pdf"
+              class="btn btn-primary"
+              download="Resume_Jeyapritha_S.pdf"
+              aria-label="Download Resume PDF"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-hero">
+          <div class="profile-frame">
+            <span class="corner-tick corner-tick--tl" aria-hidden="true"></span>
+            <span class="corner-tick corner-tick--tr" aria-hidden="true"></span>
+            <span class="corner-tick corner-tick--bl" aria-hidden="true"></span>
+            <span class="corner-tick corner-tick--br" aria-hidden="true"></span>
+            <!-- Replace src with your actual headshot in assets/images/ -->
+            <img
+              src="assets/images/profile-placeholder.svg"
+              alt="Profile portrait placeholder for Jeyapritha. S"
+              class="hero-avatar"
+              width="360"
+              height="360"
+              decoding="async"
+            >
+            <div class="profile-caption">
+              <span class="caption-name">Jeyapritha. S</span>
+              <span class="caption-place">Karaikudi, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. About Me -->
+    <section id="about" class="about section section--alt" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 id="about-title" class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Academic foundation and career direction in full stack software engineering.
+          </p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-content reveal">
+            <h3 class="about-heading">B.Tech IT student focused on practical web engineering</h3>
+            <p>
+              I am <strong>Jeyapritha. S</strong>, currently pursuing a <strong>B.Tech in Information Technology</strong> at
+              <strong>Alagappa Chettiar Government College of Engineering and Technology, Karaikudi</strong>.
+              My interest in software development centers on how clear user interfaces connect cleanly with backend logic and relational data.
+            </p>
+            <p>
+              I am seeking <strong>Full Stack Developer</strong> internships and entry-level opportunities where I can write maintainable code, strengthen my engineering fundamentals, and contribute to production web applications.
+            </p>
+
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>Degree</dt>
+                <dd>B.Tech Information Technology</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Target Role</dt>
+                <dd>Full Stack Developer (Internship or Entry-Level)</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Location</dt>
+                <dd>Karaikudi, India</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Availability</dt>
+                <dd>Available immediately for Full Stack Developer internships and entry-level roles</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="about-media reveal">
+            <!-- Optional personal photograph placeholder -->
+            <img
+              src="assets/images/about-placeholder.svg"
+              alt="Personal workspace graphic for Jeyapritha. S"
+              class="about-image"
+              width="400"
+              height="400"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="visually-hidden">Personal workspace graphic for Jeyapritha. S</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Skills -->
+    <section id="skills" class="skills section" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 id="skills-title" class="section-title">Skills</h2>
+          <p class="section-subtitle">
+            Languages, web standards, relational database tooling, and version control in my toolkit.
+          </p>
+        </header>
+
+        <div class="skills-categories">
+          <!-- Category 1: Programming Languages -->
+          <article class="skill-category-panel reveal" aria-labelledby="cat-languages">
+            <h3 id="cat-languages" class="skill-category-title">Programming Languages</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <img src="assets/icons/c.svg" alt="C language icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">C</span>
+              </li>
+              <li class="skill-item">
+                <img src="assets/icons/java.svg" alt="Java icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">Java</span>
+              </li>
+              <li class="skill-item">
+                <img src="assets/icons/python.svg" alt="Python icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">Python</span>
+              </li>
+              <li class="skill-item">
+                <img src="assets/icons/javascript.svg" alt="JavaScript icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">JavaScript</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Web Technologies -->
+          <article class="skill-category-panel reveal" aria-labelledby="cat-web">
+            <h3 id="cat-web" class="skill-category-title">Web Technologies</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <img src="assets/icons/html.svg" alt="HTML5 icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">HTML</span>
+              </li>
+              <li class="skill-item">
+                <img src="assets/icons/css.svg" alt="CSS3 icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">CSS</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Database -->
+          <article class="skill-category-panel reveal" aria-labelledby="cat-database">
+            <h3 id="cat-database" class="skill-category-title">Database</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <img src="assets/icons/mysql.svg" alt="MySQL database icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">MySQL</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Tools -->
+          <article class="skill-category-panel reveal" aria-labelledby="cat-tools">
+            <h3 id="cat-tools" class="skill-category-title">Tools</h3>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <img src="assets/icons/git.svg" alt="Git icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">Git</span>
+              </li>
+              <li class="skill-item">
+                <img src="assets/icons/github.svg" alt="GitHub icon" class="skill-icon" width="32" height="32" loading="lazy">
+                <span class="skill-name">GitHub</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Projects -->
+    <section id="projects" class="projects section section--alt" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 id="projects-title" class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Selected academic and full stack build concepts ready to connect to live repositories.
+          </p>
+        </header>
+
+        <!--
+          TO ADD MORE PROJECTS:
+          Duplicate an <article class="project-card reveal"> block below, update the image,
+          title, description, technology tags, and replace the placeholder button links.
+        -->
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img
+                src="assets/images/project-1-placeholder.svg"
+                alt="Interface preview for Student Task and Study Planner"
+                class="project-image"
+                width="640"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Student Task &amp; Study Planner</h3>
+              <p class="project-description">
+                A full stack academic productivity web application designed to organize coursework deadlines, track daily study goals, and persist task records in a structured MySQL database.
+              </p>
+
+              <ul class="project-tech" aria-label="Technologies used in Student Task and Study Planner">
+                <li class="tech-tag">HTML</li>
+                <li class="tech-tag">CSS</li>
+                <li class="tech-tag">JavaScript</li>
+                <li class="tech-tag">Python</li>
+                <li class="tech-tag">MySQL</li>
+              </ul>
+
+              <div class="project-links">
+                <!-- Replace href with your specific repository URL and add target="_blank" rel="noopener noreferrer" -->
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-outline-dark"
+                  data-placeholder-link="Student Task & Study Planner GitHub Repository URL"
+                  aria-label="GitHub repository placeholder for Student Task and Study Planner"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>View Code</span>
+                </a>
+
+                <!-- Replace href with your Live Demo URL and add target="_blank" rel="noopener noreferrer" -->
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-primary"
+                  data-placeholder-link="Student Task & Study Planner Live Demo URL"
+                  aria-label="Live demo placeholder for Student Task and Study Planner"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Open Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img
+                src="assets/images/project-2-placeholder.svg"
+                alt="Interface preview for Campus Library and Resource Portal"
+                class="project-image"
+                width="640"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Campus Library &amp; Resource Portal</h3>
+              <p class="project-description">
+                A web-based catalog and borrowing management system built to help students search available books, track issue status, and streamline campus resource records.
+              </p>
+
+              <ul class="project-tech" aria-label="Technologies used in Campus Library and Resource Portal">
+                <li class="tech-tag">HTML</li>
+                <li class="tech-tag">CSS</li>
+                <li class="tech-tag">JavaScript</li>
+                <li class="tech-tag">Java</li>
+                <li class="tech-tag">MySQL</li>
+              </ul>
+
+              <div class="project-links">
+                <!-- Replace href with your specific repository URL and add target="_blank" rel="noopener noreferrer" -->
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-outline-dark"
+                  data-placeholder-link="Campus Library & Resource Portal GitHub Repository URL"
+                  aria-label="GitHub repository placeholder for Campus Library and Resource Portal"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>View Code</span>
+                </a>
+
+                <!-- Replace href with your Live Demo URL and add target="_blank" rel="noopener noreferrer" -->
+                <a
+                  href="#projects"
+                  class="btn btn-sm btn-primary"
+                  data-placeholder-link="Campus Library & Resource Portal Live Demo URL"
+                  aria-label="Live demo placeholder for Campus Library and Resource Portal"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Open Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Education -->
+    <section id="education" class="education section" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 id="education-title" class="section-title">Education</h2>
+        </header>
+
+        <article class="ledger-entry reveal">
+          <div class="ledger-main">
+            <h3 class="ledger-title">B.Tech in Information Technology (IT)</h3>
+            <p class="ledger-org">Alagappa Chettiar Government College of Engineering and Technology, Karaikudi</p>
+            <p class="ledger-details">
+              <strong>Relevant coursework:</strong>
+              [Placeholder: Data Structures and Algorithms, Database Management Systems, Operating Systems, Object-Oriented Programming, Web Technologies, and optional CGPA]
+            </p>
+          </div>
+
+          <dl class="ledger-meta">
+            <div class="meta-pair">
+              <dt>Academic Year</dt>
+              <dd>[Current Academic Year]</dd>
+            </div>
+            <div class="meta-pair">
+              <dt>Expected Graduation</dt>
+              <dd>[Expected Graduation Year]</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- G. Certifications -->
+    <section id="certifications" class="certifications section section--alt" aria-labelledby="certifications-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 id="certifications-title" class="section-title">Certifications</h2>
+          <p class="section-subtitle">
+            Credential templates ready to link to verified course completions.
+          </p>
+        </header>
+
+        <div class="cert-list">
+          <article class="cert-item reveal">
+            <div class="cert-body">
+              <h3 class="cert-title">Full Stack Web Development Foundations</h3>
+              <p class="cert-meta">
+                Issued by [Issuing Organization], completed [Completion Month and Year]
+              </p>
+            </div>
+            <!-- Replace href with your verified credential URL and add target="_blank" rel="noopener noreferrer" -->
+            <a
+              href="#certifications"
+              class="cert-link"
+              data-placeholder-link="Full Stack Web Development Foundations Certificate URL"
+            >
+              View Certificate
+            </a>
+          </article>
+
+          <article class="cert-item reveal">
+            <div class="cert-body">
+              <h3 class="cert-title">Relational Databases &amp; MySQL Fundamentals</h3>
+              <p class="cert-meta">
+                Issued by [Issuing Organization], completed [Completion Month and Year]
+              </p>
+            </div>
+            <!-- Replace href with your verified credential URL and add target="_blank" rel="noopener noreferrer" -->
+            <a
+              href="#certifications"
+              class="cert-link"
+              data-placeholder-link="Relational Databases & MySQL Fundamentals Certificate URL"
+            >
+              View Certificate
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Experience -->
+    <section id="experience" class="experience section" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 id="experience-title" class="section-title">Experience</h2>
+        </header>
+
+        <!-- Honest Default State When No Formal Experience Is Provided -->
+        <article class="experience-empty-panel reveal">
+          <div class="experience-empty-content">
+            <h3>Seeking a first Full Stack Developer internship</h3>
+            <p>
+              I do not yet have formal industry work experience. As a B.Tech IT student building skills across frontend interfaces, Python, Java, and MySQL, I am actively looking for a Full Stack Developer internship or entry-level opportunity to contribute to a production engineering team.
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-primary">Discuss an Opportunity</a>
+        </article>
+
+        <!--
+          INTERNSHIP / EXPERIENCE TEMPLATE (Uncomment and fill when you gain experience):
+          <article class="ledger-entry reveal">
+            <div class="ledger-main">
+              <h3 class="ledger-title">[Role, e.g., Full Stack Developer Intern]</h3>
+              <p class="ledger-org">[Organization Name]</p>
+              <ul class="experience-list">
+                <li>[Responsibility or deliverable 1]</li>
+                <li>[Responsibility or deliverable 2]</li>
+                <li>[Responsibility or deliverable 3]</li>
+              </ul>
+            </div>
+            <dl class="ledger-meta">
+              <div class="meta-pair">
+                <dt>Duration</dt>
+                <dd>[May 2026 – Aug 2026]</dd>
+              </div>
+            </dl>
+          </article>
+        -->
+      </div>
+    </section>
+
+    <!-- I. Contact -->
+    <section id="contact" class="contact section section--alt" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <h2 id="contact-title" class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Reach out directly for Full Stack Developer internships, entry-level roles, or project inquiries.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Contact Information Panel -->
+          <aside class="contact-info-panel reveal" aria-label="Direct Contact Information">
+            <h3 class="contact-info-title">Direct Channels</h3>
+            <p class="contact-info-lead">
+              Available by email, phone, LinkedIn, and GitHub.
+            </p>
+
+            <ul class="contact-details-list">
+              <li class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Email</span>
+                  <a href="mailto:jeyapreetha7307@gmail.com" class="detail-value">jeyapreetha7307@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Phone</span>
+                  <a href="tel:7395886070" class="detail-value">7395886070</a>
+                </div>
+              </li>
+
+              <li class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/jeyapritha-s-685a86421"
+                    class="detail-value"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    linkedin.com/in/jeyapritha-s-685a86421
+                  </a>
+                </div>
+              </li>
+
+              <li class="contact-detail-item">
+                <span class="contact-detail-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">GitHub</span>
+                  <a
+                    href="https://github.com/paruthi223"
+                    class="detail-value"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    github.com/paruthi223
+                  </a>
+                </div>
+              </li>
+            </ul>
+
+            <a
+              href="resume/resume.pdf"
+              class="btn btn-primary btn-full"
+              download="Resume_Jeyapritha_S.pdf"
+              aria-label="Download Resume PDF"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </aside>
+
+          <!-- Contact Form Panel -->
+          <div class="contact-form-panel reveal">
+            <!--
+              EMAIL DELIVERY VIA FORMSUBMIT:
+              Submits sender details (Name, Email, Subject, Message) directly to jeyapreetha7307@gmail.com.
+              Requires serving over http:// or https:// (and 1-time email activation on the first submission).
+            -->
+            <form
+              id="contactForm"
+              class="contact-form"
+              action="https://formsubmit.co/ajax/jeyapreetha7307@gmail.com"
+              method="POST"
+              novalidate
+            >
+              <input type="hidden" name="_template" value="table">
+              <input type="text" name="_honey" id="formHoneypot" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName" class="form-label">Name <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    class="form-control"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                    aria-describedby="nameError"
+                  >
+                  <span id="nameError" class="field-error" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail" class="form-label">Email <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    class="form-control"
+                    placeholder="you@company.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="emailError"
+                  >
+                  <span id="emailError" class="field-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject" class="form-label">Subject <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="contactSubject"
+                  name="subject"
+                  class="form-control"
+                  placeholder="Full Stack Developer Internship Opportunity"
+                  required
+                  aria-describedby="subjectError"
+                >
+                <span id="subjectError" class="field-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Message <span class="required-mark" aria-hidden="true">*</span></label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  class="form-control form-textarea"
+                  rows="5"
+                  placeholder="Share role details, timeline, or project context"
+                  required
+                  aria-describedby="messageError"
+                ></textarea>
+                <span id="messageError" class="field-error" role="alert"></span>
+              </div>
+
+              <button type="submit" id="submitBtn" class="btn btn-primary btn-full">
+                <span class="btn-text">Send Message</span>
+              </button>
+
+              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
+              <p class="form-integration-note">
+                Messages are routed through FormSubmit to <code>jeyapreetha7307@gmail.com</code> when hosted over <code>http://</code> or <code>https://</code>. Confirm the one-time activation email on the first live submission.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <p class="footer-name">Jeyapritha. S</p>
+        <p class="footer-tagline">Full Stack Developer Portfolio, Karaikudi</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Quick Links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a
+          href="https://github.com/paruthi223"
+          class="social-icon-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Jeyapritha. S on GitHub (paruthi223)"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/jeyapritha-s-685a86421"
+          class="social-icon-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Jeyapritha. S on LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">
+          &copy; <span id="currentYear">2026</span> Jeyapritha. S. All rights reserved.
+        </p>
+        <a href="#hero" class="footer-top-link">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button
+    type="button"
+    id="backToTop"
+    class="back-to-top"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
